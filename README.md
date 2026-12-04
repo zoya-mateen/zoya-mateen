@@ -28,21 +28,23 @@
 - **Data Entry Form Project** – A Tkinter-based data entry application.
 - **ForexVision AI** – An AI-based multi-currency forex prediction system.
 
+
 ### 🤝 Connect With Me
 
 <p align="left">
-  <a href="https://www.linkedin.com/in/zoya-mateen-4844ab322/">
-    LinkedIn
+  <a href="https://www.linkedin.com/in/zoya-mateen-4844ab322/" target="_blank">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="40" height="40" alt="LinkedIn"/>
   </a>
-  &nbsp; | &nbsp;
-  <a href="https://instagram.com/zoya__mateen">
-    Instagram
+  &nbsp;&nbsp;
+  <a href="https://www.instagram.com/zoya__mateen/" target="_blank">
+    <img src="https://cdn.simpleicons.org/instagram/E4405F" width="40" height="40" alt="Instagram"/>
   </a>
-  &nbsp; | &nbsp;
+  &nbsp;&nbsp;
   <a href="mailto:zoyamehh@gmail.com">
-    Email
+    <img src="https://cdn-icons-png.flaticon.com/512/732/732200.png" width="40" height="40" alt="Email"/>
   </a>
 </p>
+
 
 ---
 
